@@ -1,4 +1,3 @@
-Welcome to the The-integration-of-mobile-phones-and-computers-miniaturization-of-computers-and-the-development-di wiki!
 The integration of mobile phones and computers (miniaturization of computers) and the development direction of future computers
 The author：Barry Li
 The auditor：Maggie Zhang
